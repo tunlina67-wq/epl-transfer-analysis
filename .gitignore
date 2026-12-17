@@ -1,1 +1,38 @@
+# Secrets (MongoDB connection strings often live here)
+.env
+.env.*
+!.env.example
+secrets.py
+config_local.py
 
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# MongoDB local files and dumps
+*.bson
+*.metadata.json
+mongodb-data/
+data/db/
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
